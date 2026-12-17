@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c30"/><stop offset="1" stop-color="#101014"/></linearGradient><linearGradient id="hood" x2="1" y2="1"><stop stop-color="#5a456d"/><stop offset="1" stop-color="#241d30"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="720" height="760" fill="url(#bg)"/><path d="M520 110L650 110L650 240L520 240Z" fill="#ff5b35" opacity=".15"/><circle cx="110" cy="130" r="100" fill="#72c9ff" opacity=".1"/>
+<text x="44" y="58" fill="#ff83b7" font-family="monospace" font-size="17" letter-spacing="5">BBLSTOK / PODLASIE CLUB</text><text x="676" y="58" text-anchor="end" fill="#eee" opacity=".6" font-family="monospace" font-size="13">DROP 003</text>
+<ellipse cx="360" cy="660" rx="230" ry="28" fill="#000" opacity=".6" filter="url(#shadow)"/>
+<path d="M265 205 Q265 110 360 110 Q455 110 455 205 L505 230 L590 315 L520 380 L470 330 L470 620 Q360 660 250 620 L250 330 L200 380 L130 315 L215 230Z" fill="url(#hood)" stroke="#9b82b3" stroke-width="3"/>
+<path d="M265 205 Q360 290 455 205 Q440 340 360 350 Q280 340 265 205Z" fill="#17141e" stroke="#9b82b3" stroke-width="3"/>
+<path d="M344 330V425M376 330V425" stroke="#c9b9d8" stroke-width="4"/><path d="M250 500 Q360 535 470 500 L470 575 Q360 610 250 575Z" fill="#31263c" stroke="#9b82b3" stroke-width="2"/>
+<text x="360" y="420" text-anchor="middle" fill="#f3f0e9" font-family="Georgia,serif" font-size="38" font-weight="bold">ŻUBR</text>
+<path d="M310 450 Q325 432 340 448 L355 440 L372 449 L388 442 L410 454 L402 472 L382 475 L365 465 L345 476 L326 470Z" fill="#d7ff3f"/>
+<text x="360" y="510" text-anchor="middle" fill="#ff83b7" font-family="monospace" font-size="13" letter-spacing="4">WILD EAST</text>
+<text x="360" y="530" text-anchor="middle" fill="#eee" opacity=".8" font-family="monospace" font-size="10" letter-spacing="3">15—001 / PODLASIE</text>
+<text x="44" y="710" fill="#eee" opacity=".65" font-family="monospace" font-size="12" letter-spacing="3">LOCAL LEGEND / NO FILTER</text><text x="676" y="710" text-anchor="end" fill="#ff83b7" font-family="monospace" font-size="12">BBLSTOK®</text></svg>
